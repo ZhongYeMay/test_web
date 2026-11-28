@@ -18,10 +18,11 @@
   loadStyle('assets/release-playcount.css');
   loadStyle('assets/cloud-engagement.css?v=077');
 
+  const isNovaHomepage = document.body.classList.contains('nova-site');
   loadScript('assets/watch-progress-core-072.js', () => {
-    loadScript('assets/community-tags.js', () => {
+    loadScript(isNovaHomepage ? 'assets/community-tags.js?v=mayos-1' : 'assets/community-tags.js', () => {
       loadScript('assets/cloud-engagement.js?v=077', () => {
-        loadScript('assets/contribute.js');
+        if (!isNovaHomepage) loadScript('assets/contribute.js');
       });
     });
   });

@@ -16,6 +16,7 @@
   let actualTags = [];
   let currentVideoId = '';
   let deepLinkOpened = false;
+  const isNovaHomepage = document.body.classList.contains('nova-site');
 
   const safeText = value => String(value ?? '');
   const itemById = id => Array.isArray(items) ? items.find(item => item.id === id) : null;
@@ -72,19 +73,26 @@
   }
 
   function rebuildTagControls() {
-    const tags = actualTags;
+    const tags = isNovaHomepage
+      ? [...new Set([...actualTags, ...items.flatMap(video => video.tags)])]
+      : actualTags;
     chipsEl.innerHTML = '';
     ['全部', ...tags].forEach((tag, index) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = `chip${index === 0 ? ' active' : ''}`;
       button.dataset.filter = tag;
-      button.textContent = tag === '全部' ? '全部视频' : `#${tag}`;
+      button.textContent = isNovaHomepage ? tag : tag === '全部' ? '全部视频' : `#${tag}`;
       button.setAttribute('aria-pressed', index === 0 ? 'true' : 'false');
       button.addEventListener('click', () => useFilter(tag));
       chipsEl.appendChild(button);
     });
-    filter = '全部';
+    if (!isNovaHomepage) filter = '全部';
+    if (isNovaHomepage && !tags.includes(filter)) {
+      filter = '全部';
+      apply();
+    }
+    setChipActive(filter);
 
     const navGroups = document.querySelectorAll('.side .nav');
     const tagNav = navGroups[1];
@@ -155,7 +163,7 @@
 
   function syncBrowseMode() {
     const query = searchInputEl ? searchInputEl.value.trim() : '';
-    const grouped = !demoMode && filter === '全部' && !query && sectionsEl.childElementCount > 0;
+    const grouped = !isNovaHomepage && !demoMode && filter === '全部' && !query && sectionsEl.childElementCount > 0;
     sectionsEl.hidden = !grouped;
     gridEl.hidden = grouped;
     if (emptyEl && grouped) emptyEl.style.display = 'none';
@@ -170,7 +178,7 @@
       manifestRows = Array.isArray(manifest.videos) ? manifest.videos.filter(Boolean) : [];
       actualTags = [...new Set(manifestRows.flatMap(video => Array.isArray(video.tags) ? video.tags.map(safeText).filter(Boolean) : []))];
       rebuildTagControls();
-      rebuildTagSections();
+      if (!isNovaHomepage) rebuildTagSections();
       syncBrowseMode();
       const detail = document.getElementById('sourceDetail');
       if (detail && sourcePanelEl.dataset.state === 'online') detail.textContent = `${manifest.repository || 'ZhongYeMay/novavideos'} · ${actualTags.length} 个实际 tag · 每小时自动扫描`;
@@ -185,8 +193,9 @@
   searchInputEl?.addEventListener('input', () => queueMicrotask(syncBrowseMode));
   document.getElementById('searchForm')?.addEventListener('submit', () => queueMicrotask(syncBrowseMode));
   new MutationObserver(() => {
+    if (isNovaHomepage) rebuildTagControls();
     if (manifestRows.length) {
-      rebuildTagSections();
+      if (!isNovaHomepage) rebuildTagSections();
       syncBrowseMode();
       refreshFavorites();
       tryOpenDeepLink();
@@ -207,7 +216,8 @@
   favoritesPanel.className = 'favorites-panel';
   favoritesPanel.hidden = true;
   favoritesPanel.innerHTML = '<div class="head"><div><h2>我的收藏</h2><p>收藏只保存在当前浏览器。</p></div></div><div class="favorites-grid grid" id="favoritesGrid"></div>';
-  document.getElementById('continueWatching')?.insertAdjacentElement('beforebegin', favoritesPanel);
+  const favoritesAnchor = isNovaHomepage ? recommendEl : document.getElementById('continueWatching');
+  favoritesAnchor?.insertAdjacentElement(isNovaHomepage ? 'afterend' : 'beforebegin', favoritesPanel);
   const favoritesGrid = favoritesPanel.querySelector('#favoritesGrid');
 
   function refreshFavorites() {
