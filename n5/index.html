@@ -2,210 +2,76 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f7f7f2">
-<meta name="description" content="言葉の庭 · 一个清爽、温柔、可以互动的 JLPT N5 日语复习空间。语法、假名、罗马音、例句、词汇闪卡与测验。">
-<title>言葉の庭 · 日语 N5 学习笔记</title>
-<style>
-:root{--bg:#f7f7f2;--paper:#fff;--ink:#253333;--muted:#778783;--line:#e4eae4;--green:#345e52;--green2:#1b7b65;--blush:#f4dfd5;--cream:#f9f1df;--mint:#e6f1e9;--lavender:#ece8f4;--shadow:0 16px 60px rgba(29,60,52,.065);--radius:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif;font-size:14px;line-height:1.6}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}::selection{background:#e9ceb8}button:focus-visible,input:focus-visible{outline:3px solid #b7cfc5;outline-offset:3px}.app{max-width:1600px;margin:auto;min-height:100vh;display:grid;grid-template-columns:250px minmax(0,1fr)}.sidebar{padding:30px 20px 24px 28px;border-right:1px solid var(--line);background:rgba(255,255,255,.50);display:flex;flex-direction:column;gap:40px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.06em;color:var(--green)}.brand-mark{display:grid;place-items:center;width:43px;height:43px;border-radius:15px;background:var(--green);color:#fff;font-size:24px;font-family:serif;box-shadow:0 9px 19px rgba(52,94,82,.2)}.brand small{display:block;letter-spacing:.1em;font-size:9px;font-weight:600;color:#9aaba2;margin-top:2px}.nav-label,.tiny-label{font-size:10px;font-weight:800;letter-spacing:.18em;color:#99a6a1;text-transform:uppercase}.nav{display:flex;flex-direction:column;gap:7px}.nav-item{width:100%;display:flex;align-items:center;gap:13px;border:0;background:transparent;padding:13px 14px;border-radius:14px;text-align:left;color:#657b72;font-weight:650;transition:.22s}.nav-item svg{width:19px;height:19px;stroke-width:1.7}.nav-item:hover{background:#eef3ec;color:var(--green)}.nav-item.active{background:var(--green);color:#fff;box-shadow:0 7px 18px rgba(45,86,72,.16)}.nav-item .nav-count{margin-left:auto;font-size:10px;opacity:.75}.side-note{margin-top:auto;padding:22px 18px;background:#e9f0e9;border-radius:20px;position:relative;overflow:hidden}.side-note:after{content:"✿";font-size:112px;position:absolute;right:-24px;bottom:-58px;color:#d4e2d6}.side-note p{font-size:12px;color:#577066;position:relative;z-index:1}.side-note strong{font-family:Georgia,"Yu Mincho",serif;font-size:24px;color:#345e52;font-weight:500;position:relative;z-index:1}.side-footer{font-size:10px;color:#a2afa9}.content{min-width:0;padding:25px clamp(22px,4.4vw,72px) 75px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:29px}.crumb{color:#8d9e97;font-size:12px;letter-spacing:.045em}.crumb strong{color:var(--green);font-weight:750}.top-actions{display:flex;align-items:center;gap:10px}.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-size:12px;color:#5c7569;font-weight:650}.pill:hover{border-color:#afcabb}.avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#e6ebe1;color:#486456;font-family:serif;font-size:17px}.page{display:none;animation:enter .28s ease both}.page.active{display:block}@keyframes enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}.hero{min-height:316px;display:grid;grid-template-columns:1.2fr .8fr;background:linear-gradient(112deg,#e5eee7 0%,#eff2df 58%,#f3e7da 100%);border:1px solid #e2ebdf;border-radius:29px;overflow:hidden;box-shadow:var(--shadow);position:relative}.hero-copy{padding:47px 25px 40px 49px;z-index:1}.eyebrow{font-size:11px;letter-spacing:.19em;font-weight:850;color:#698c7b;text-transform:uppercase}.hero h1{font-weight:750;letter-spacing:-.03em;margin:17px 0 10px;font-size:clamp(28px,3.55vw,49px);line-height:1.33;color:#2d4b40}.hero h1 em{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-style:normal;font-weight:500;color:#b4756a}.hero p{font-size:13px;line-height:2;color:#6f8379;max-width:400px}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:12px;padding:11px 17px;background:var(--green);color:white;font-weight:750;display:inline-flex;gap:8px;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(29,85,64,.13);transition:transform .15s,background .15s}.btn:hover{transform:translateY(-2px);background:#25483d}.btn-secondary{background:#fff;color:#3e5a50;box-shadow:none;border:1px solid #d8e5d9}.btn-secondary:hover{background:#f7faf7}.hero-art{display:grid;place-items:center;position:relative;min-height:310px}.sun{position:absolute;width:232px;height:232px;border-radius:50%;background:linear-gradient(135deg,#e5d1bb,#f5e7cf);filter:blur(.1px);top:36px;right:60px;opacity:.9}.art-circle{position:relative;border:1px solid rgba(255,255,255,.84);width:250px;height:250px;border-radius:50%;display:grid;place-items:center;z-index:1}.art-circle:before{content:"";border:1px dashed rgba(68,105,83,.18);width:205px;height:205px;border-radius:50%;position:absolute}.kanji{font-family:"Yu Mincho","Noto Serif JP",serif;font-size:112px;font-weight:400;color:#3a5a4f;text-shadow:0 12px 22px rgba(36,80,60,.09);line-height:1;transform:translateY(-7px)}.art-small{font-size:11px;letter-spacing:.32em;color:#698378;position:absolute;bottom:60px}.flwr{position:absolute;font-size:30px;color:#cf9894;opacity:.65}.flwr.f1{top:16px;left:14px;transform:rotate(-30deg)}.flwr.f2{bottom:16px;right:33px;font-size:18px;transform:rotate(35deg)}.flwr.f3{top:50px;right:14px;font-size:17px;color:#93b9aa}.section-heading{margin:37px 0 18px;display:flex;align-items:end;justify-content:space-between;gap:14px}.section-heading h2,.page-heading h1{font-size:22px;margin:5px 0 0;letter-spacing:-.03em;color:#2d4940}.section-heading p,.page-heading p{color:#8b9a91;margin:7px 0 0;font-size:12px}.linkish{border:0;background:none;color:var(--green2);font-size:12px;font-weight:750;padding:5px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.stat{padding:24px 24px 20px;border:1px solid var(--line);background:#fff;border-radius:20px;min-height:126px;box-shadow:var(--shadow)}.stat .cap{font-size:12px;color:#889c90}.stat b{font-size:29px;letter-spacing:-.04em;line-height:1.7;font-weight:750;color:#304c40}.stat em{font-style:normal;font-size:11px;color:#9faea4;margin-left:5px}.stat .st-bar{height:5px;border-radius:5px;background:#eef1ee;margin-top:7px;overflow:hidden}.st-bar span{display:block;background:#8db39c;height:100%;width:0%;transition:width .35s}.two-cols{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(260px,.74fr);gap:16px}.surface{background:#fff;border:1px solid var(--line);border-radius:21px;padding:26px;box-shadow:var(--shadow)}.surface h3{margin:0 0 4px;font-size:17px}.surface .sub{font-size:11px;color:#91a097}.phrase{background:#f5eee5;border-color:#f2e4d5;position:relative;overflow:hidden}.phrase::after{content:"言";position:absolute;right:12px;bottom:-68px;font-size:173px;opacity:.06;font-family:serif}.phrase .jp{font-size:27px;font-weight:600;letter-spacing:.015em;line-height:1.55;margin:26px 0 7px;color:#455b52}.kana{font-size:12px;color:#788c82}.roma{font-size:11px;color:#a3aaa4;letter-spacing:.02em}.translation{color:#40584f;font-size:13px;font-weight:650;margin-top:10px}.path-list{display:flex;flex-direction:column;gap:9px;margin-top:18px}.path-entry{display:flex;justify-content:space-between;align-items:center;padding:11px 13px;border:1px solid var(--line);border-radius:12px}.path-entry span{color:#64796e;font-size:12px}.path-entry strong{color:var(--green);font-size:12px}.mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.feature{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 20px 23px;text-align:left;transition:.2s}.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.feature .feature-icon{height:45px;width:45px;border-radius:14px;background:#edf1e8;display:grid;place-items:center;font-size:24px;margin-bottom:15px}.feature:nth-child(2) .feature-icon{background:#f7e9e1}.feature:nth-child(3) .feature-icon{background:#ece9f6}.feature h3{margin:0;font-size:15px}.feature p{font-size:11px;color:#84988a;margin:6px 0 0}.page-heading{margin:5px 0 23px}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:210px;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}.search:focus{border-color:#9fbeb1}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 21px}.filter{border:1px solid #e1e8e1;color:#6b8274;background:#fff;border-radius:999px;padding:8px 13px;font-size:12px}.filter.active{background:#325f50;border-color:#325f50;color:#fff}.checkline{display:flex;gap:7px;align-items:center;color:#788c82;font-size:12px}.checkline input{accent-color:#416e59}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.lesson-card{border:1px solid var(--line);border-radius:20px;background:#fff;padding:23px 24px 19px;display:flex;flex-direction:column;gap:7px;box-shadow:var(--shadow);transition:transform .15s}.lesson-card:hover{transform:translateY(-2px)}.lesson-card .lesson-top{display:flex;align-items:center;justify-content:space-between;gap:6px}.tag{font-size:10px;background:#edf3ed;color:#5d816d;border-radius:100px;padding:4px 10px;font-weight:700}.lesson-card h3{font-size:17px;margin:7px 0 3px;font-weight:720}.lesson-card .jp-sample{font-size:18px;font-weight:650;line-height:1.7;color:#36584b;word-break:keep-all}.lesson-card .cn{font-size:12px;color:#7e9186}.lesson-card .notes{font-size:12px;color:#84968b;background:#f6f8f3;border-radius:11px;padding:10px 12px;margin-top:4px;line-height:1.8}.lesson-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:11px}.master{border:1px solid #d7e3d9;background:#fff;color:#63816d;border-radius:999px;font-size:11px;padding:7px 12px;display:inline-flex;align-items:center;gap:6px}.master.done{background:#e7f2e9;color:#256d54;border-color:#bdd6c5}.empty{text-align:center;padding:55px 20px;color:#8b9f92;font-size:13px;border:1px dashed #ccd8d0;border-radius:18px}.vocab-layout{display:grid;grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);gap:18px}.flash-panel{position:sticky;top:20px;align-self:start}.flashcard{min-height:268px;background:linear-gradient(145deg,#e5f0e8,#f5efe5);border:1px solid #e1eae1;border-radius:24px;padding:25px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;position:relative;cursor:pointer;user-select:none}.flashcard .flash-kicker{position:absolute;top:22px;left:24px;color:#86a293;font-size:11px;letter-spacing:.12em}.flashcard .flash-jp{font-size:44px;font-family:"Yu Mincho",serif;font-weight:600;color:#335b4d}.flashcard .flash-answer{text-align:center;font-size:15px;color:#58766a}.flashcard .flash-desc{font-size:11px;color:#91a69a}.flash-controls{display:flex;gap:10px;margin-top:12px}.flash-controls button{flex:1}.word-list{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}.word-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);align-items:center;font-size:12px}.word-row:last-child{border-bottom:none}.word-row strong{font-size:15px;color:#3e5c4e}.word-row span{color:#82978b}.quiz-shell{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:18px}.quiz-card{min-height:410px;padding:30px 33px}.quiz-counter{display:flex;justify-content:space-between;align-items:center;color:#8a9b90;font-size:12px}.quiz-progress{height:6px;background:#edf1eb;border-radius:9px;overflow:hidden;margin:15px 0 32px}.quiz-progress div{height:100%;background:#78ac92;width:0%;transition:width .3s}.quiz-question{font-size:25px;line-height:1.6;font-weight:700;color:#2a4d40;margin:0 0 11px}.quiz-context{font-size:12px;color:#799082;margin-bottom:24px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.answer{border:1px solid #e3ebe3;background:#fff;border-radius:13px;padding:15px;text-align:left;color:#4c6658;transition:.18s;font-size:13px}.answer:hover:not(:disabled){border-color:#a7c8b4;background:#f7faf6}.answer.selected{border-color:#477c63;background:#eaf4ed}.answer.correct{border-color:#78ac87;background:#e3f3e6}.answer.wrong{border-color:#dc9e98;background:#fff1ed}.answer:disabled{cursor:default}.feedback{margin-top:18px;border-radius:13px;background:#f3f7f2;color:#4e6b5a;padding:13px 15px;font-size:12px;line-height:1.9}.quiz-actions{display:flex;gap:9px;margin-top:21px}.quiz-note{padding:20px;background:#f4f0e8;border-radius:20px;border:1px solid #eee7d9;height:fit-content}.quiz-note h3{margin:0 0 8px}.quiz-note p{color:#8a8d7e;font-size:12px;line-height:1.9}.quiz-done{text-align:center;padding:25px 5px}.quiz-done .big{font-size:60px;font-weight:750;color:#3d6c56}.info-strip{background:#f1f6f0;border:1px solid #e0ecdf;border-radius:16px;padding:16px 19px;color:#678273;font-size:12px;margin:16px 0}.footer{margin-top:45px;padding:23px 2px;border-top:1px solid var(--line);font-size:11px;color:#a0ada3;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.muted{color:#8fa198}.mt8{margin-top:8px}.hide-reading .kana,.hide-reading .roma,.hide-reading .flash-answer .kana{filter:blur(5px);opacity:.5;transition:.15s}.hide-reading .kana:hover,.hide-reading .roma:hover{filter:none;opacity:1}
-@media(max-width:1100px){.app{grid-template-columns:205px minmax(0,1fr)}.sidebar{padding:24px 13px}.content{padding:25px 28px 55px}.hero-copy{padding-left:34px}.hero-art .art-circle{width:190px;height:190px}.art-circle:before{width:155px;height:155px}.kanji{font-size:88px}.sun{width:200px;height:200px;right:30px}.lesson-grid{grid-template-columns:1fr}}
-@media(max-width:760px){.app{display:block}.sidebar{position:fixed;z-index:50;bottom:0;top:auto;height:70px;width:100%;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(253,253,249,.95);backdrop-filter:blur(22px);border-right:0;border-top:1px solid var(--line);display:block}.brand,.sidebar .nav-label,.side-note,.side-footer{display:none}.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}.nav-item{padding:6px 0;display:flex;flex-direction:column;gap:2px;justify-content:center;font-size:10px;border-radius:10px}.nav-item svg{width:19px;height:19px}.nav-item .nav-count{display:none}.content{padding:19px 16px 110px}.topbar{margin-bottom:18px}.crumb{font-size:11px}.top-actions .pill{font-size:10px;padding:7px 9px}.hero{grid-template-columns:1fr;min-height:320px}.hero-copy{padding:32px 24px 12px}.hero h1{font-size:32px;margin:13px 0 8px}.hero-art{position:absolute;right:-40px;bottom:-100px;opacity:.26;width:230px;min-height:230px;pointer-events:none}.hero-art .art-circle{width:210px;height:210px}.hero-copy{position:relative;z-index:2}.stats{gap:8px}.stat{padding:15px 13px;min-height:102px;border-radius:16px}.stat b{font-size:23px}.stat .cap{font-size:10px}.stat em{font-size:9px}.two-cols,.mini-grid,.vocab-layout,.quiz-shell{grid-template-columns:1fr}.section-heading{margin-top:28px}.mini-grid{gap:9px}.feature{display:flex;align-items:center;gap:14px;padding:15px}.feature .feature-icon{margin:0;width:45px;flex-shrink:0}.feature p{margin:0}.flash-panel{position:static}.answers{grid-template-columns:1fr}.quiz-card{padding:23px 19px}.quiz-question{font-size:21px}.word-row{grid-template-columns:1fr 1fr 1fr;padding:13px 12px;gap:5px}.word-row strong{font-size:13px}.word-row span{font-size:11px}.page-heading h1{font-size:23px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition:none!important}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171b1d">
+<meta name="description" content="言葉の庭 KOTOBA STUDIO · 设计精致的 JLPT N5 日语课程、语法图鉴、单词闪卡和互动练习。">
+<title>言葉の庭 — KOTOBA STUDIO · JLPT N5</title>
+<link rel="stylesheet" href="./assets/ui-v2.css?v=2">
+<script defer src="./assets/data.js?v=2"></script>
+<script defer src="./assets/ui-v2.js?v=2"></script>
 </head>
 <body>
-<div class="app" id="app">
-<aside class="sidebar">
-  <a class="brand" href="#home" aria-label="言葉の庭 首页"><span class="brand-mark">葉</span><span>言葉の庭<small>KOTOBA NO NIWA · JLPT N5</small></span></a>
-  <div><div class="nav-label" style="margin:0 0 17px 15px">STUDY SPACE</div>
-    <nav class="nav" aria-label="页面导航">
-      <button class="nav-item active" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg>学习首页</button>
-      <button class="nav-item" data-nav="lessons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h9M8 12h9M8 16h5"/></svg>语法笔记<span class="nav-count" id="navLessonCount"></span></button>
-      <button class="nav-item" data-nav="vocab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h14v16l-7-3-7 3z"/><path d="M9 8h6M9 11h5"/></svg>词汇闪卡</button>
-      <button class="nav-item" data-nav="quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1.2.9-1.5 1.5-1.5 3M12 17h.01"/></svg>互动测验</button>
-    </nav>
-  </div>
-  <div class="side-note"><span class="tiny-label">今日のひとこと</span><p><strong>一歩ずつ。</strong></p><p>每次迈出一小步，也是在向目标靠近。</p></div>
-  <div class="side-footer">© KOTOBA NO NIWA · 静态学习站</div>
+<div id="app">
+<aside class="sidebar" aria-label="网站导航">
+  <div class="side-logo"><span class="logo-symbol">言</span><span><span class="brand-title">言葉の庭</span><span class="brand-sub">KOTOBA STUDIO / N5</span></span></div>
+  <div class="side-caption">NAVIGATION / メニュー</div>
+  <nav class="nav-list">
+    <button type="button" class="nav-link active" data-nav="home"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/></svg></span>概览<span class="nav-num">01</span></button>
+    <button type="button" class="nav-link" data-nav="library"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h9M8 12h9M8 16h6"/></svg></span>语法图鉴<span class="nav-num">02</span></button>
+    <button type="button" class="nav-link" data-nav="vocab"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 3h14v18l-7-4-7 4zM9 8h6M9 12h5"/></svg></span>单词手帐<span class="nav-num">03</span></button>
+    <button type="button" class="nav-link" data-nav="quiz"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1.2.9-1.5 1.5-1.5 3M12 17h.01"/></svg></span>巩固练习<span class="nav-num">04</span></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="side-poster"><small>日々の積み重ね</small><strong>一歩ずつ。</strong><p>每天一点点，走得更远。</p></div><div class="side-copy">MADE WITH CARE · JAPANESE N5</div></div>
 </aside>
-<div class="content">
-  <header class="topbar"><div class="crumb">STUDY JOURNAL <span style="padding:0 6px">/</span> <strong id="crumbName">学习首页</strong></div><div class="top-actions"><button class="pill" id="toggleReading" title="隐藏或显示假名与罗马音">あ / A <span id="readingState">显示读音</span></button><span class="avatar" aria-hidden="true">日</span></div></header>
+<div class="shell">
+  <header class="masthead">
+    <div class="breadcrumbs">STUDY ROOM <span style="padding:0 8px;color:var(--accent)">/</span> <b id="crumb">OVERVIEW</b></div>
+    <div class="top-tools"><button class="small-pill" id="readingBtn" type="button" aria-pressed="false">あA · 隐藏读音</button><button class="icon-btn" id="themeBtn" type="button" aria-label="切换深浅色主题">☾</button><span class="top-profile" aria-hidden="true">学</span></div>
+  </header>
   <main>
-  <section class="page active" id="page-home">
-    <div class="hero">
-      <div class="hero-copy"><div class="eyebrow">YOUR LITTLE JAPANESE GARDEN · N5</div><h1>让日语学习，<br>成为每天的<em>小确幸。</em></h1><p>从「こんにちは」到「日本へ行きたいです」。<br>把学过的语法和词汇，慢慢变成自己的语言。</p><div class="hero-buttons"><button class="btn" data-go="lessons">继续复习 <span aria-hidden="true">↗</span></button><button class="btn btn-secondary" data-go="quiz">开始小测验 <span aria-hidden="true">→</span></button></div></div>
-      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="art-circle"><span class="flwr f1">✿</span><span class="flwr f2">✿</span><span class="flwr f3">✦</span><div class="kanji">言葉</div><div class="art-small">ことば · KOTOBA</div></div></div>
-    </div>
-    <div class="section-heading"><div><div class="eyebrow">LEARNING SNAPSHOT</div><h2>你的学习小花园 <span aria-hidden="true">🌱</span></h2></div><span class="muted" style="font-size:11px">进度仅存于此设备</span></div>
-    <div class="stats">
-      <div class="stat"><div class="cap">语法知识卡</div><b id="statLessonTotal">—</b><em>cards</em><div class="st-bar"><span style="width:100%;background:#d7decf"></span></div></div>
-      <div class="stat"><div class="cap">已标记掌握</div><b id="statMastered">0</b><em>cards</em><div class="st-bar"><span id="statMasterBar"></span></div></div>
-      <div class="stat"><div class="cap">练习累计正确</div><b id="statCorrect">0</b><em id="statAttempts">/ 0</em><div class="st-bar"><span id="statQuizBar"></span></div></div>
-    </div>
-    <div class="section-heading"><div><div class="eyebrow">SLOW AND STEADY</div><h2>今天，从一句日语开始</h2></div></div>
-    <div class="two-cols">
-      <div class="surface phrase"><div class="eyebrow">TODAY'S PHRASE · 一日一句</div><div class="jp">日本語をもっと勉強したいです。</div><div class="kana">にほんごを もっと べんきょうしたいです。</div><div class="roma">Nihongo o motto benkyō shitai desu.</div><div class="translation">我想更努力地学习日语。</div><p class="muted" style="font-size:11px;margin-top:16px">文法：～たいです（表示愿望）</p></div>
-      <div class="surface"><div class="eyebrow">LEARNING PATH</div><h3 style="margin-top:8px">你的复习路线</h3><p class="sub">按照课程进度，循序渐进。</p><div class="path-list"><div class="path-entry"><span>01 · 助词与基础句型</span><strong>已学习 ✓</strong></div><div class="path-entry"><span>02 · 动词与形容词</span><strong>已学习 ✓</strong></div><div class="path-entry"><span>03 · 邀请与愿望表达</span><strong>正在巩固 ↗</strong></div></div></div>
-    </div>
-    <div class="section-heading"><div><div class="eyebrow">EXPLORE</div><h2>选择今天的学习方式</h2></div></div>
-    <div class="mini-grid"><button class="feature" data-go="lessons"><span class="feature-icon">文</span><div><h3>语法笔记</h3><p>完整例句 · 假名 · 罗马音</p></div></button><button class="feature" data-go="vocab"><span class="feature-icon">あ</span><div><h3>词汇闪卡</h3><p>点击翻面，记住常用词</p></div></button><button class="feature" data-go="quiz"><span class="feature-icon">✎</span><div><h3>互动测验</h3><p>随机小测，立即查看讲解</p></div></button></div>
-  </section>
-  <section class="page" id="page-lessons">
-    <div class="page-heading"><div class="eyebrow">GRAMMAR NOTES · 文法</div><h1>语法知识花园</h1><p>从最初的「です」到近期的「～たくなかったです」，按主题整理；点击标记你已经掌握的知识。</p></div>
-    <div class="toolbar"><input class="search" id="lessonSearch" type="search" placeholder="搜索：助词、语法、例句、中文释义…" aria-label="搜索语法"><label class="checkline"><input type="checkbox" id="onlyNew">仅看未掌握</label></div><div class="filters" id="lessonFilters"></div><div class="lesson-grid" id="lessonGrid"></div><div class="empty" id="lessonEmpty" hidden>没有找到匹配的语法。试试其他关键词吧。</div>
-  </section>
-  <section class="page" id="page-vocab">
-    <div class="page-heading"><div class="eyebrow">WORD CARDS · 単語</div><h1>每天一点点，记住新词</h1><p>先看汉字，自己回忆读音和中文；点闪卡翻面查看答案。</p></div>
-    <div class="vocab-layout"><div class="flash-panel"><div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="点击闪卡查看或隐藏读音与词义"><div class="flash-kicker" id="flashCounter">01 / 30</div><div class="flash-jp" id="flashWord">日本語</div><div class="flash-answer" id="flashAnswer" style="display:none"><div id="flashKana"></div><div id="flashRoma" class="roma"></div><div class="translation" id="flashCn"></div></div><div class="flash-desc" id="flashHint">点击卡片翻面</div></div><div class="flash-controls"><button class="btn btn-secondary" id="prevWord">← 上一个</button><button class="btn" id="nextWord">下一个 →</button></div></div><div><input class="search" id="vocabSearch" type="search" style="width:100%;margin-bottom:12px" placeholder="搜索汉字、假名、中文…" aria-label="搜索词汇"><div class="word-list" id="wordList"></div></div></div>
-  </section>
-  <section class="page" id="page-quiz">
-    <div class="page-heading"><div class="eyebrow">MINI QUIZ · 練習</div><h1>温柔地检测一下自己</h1><p>每轮10题，涵盖已学过的助词、形容词、动词、邀请和愿望表达。完成后记录在你的设备上。</p></div>
-    <div class="quiz-shell"><div class="surface quiz-card" id="quizArea"></div><aside class="quiz-note"><div class="eyebrow">STUDY TIP</div><h3>不用着急 🌷</h3><p>每题先理解句子的意思，再判断助词或动词变形。选错也没关系，查看解析后记住规律。</p><p>测验题库与正式课程独立，不包含当前尚未回答的第49题。</p><button class="btn btn-secondary" id="restartQuiz" style="width:100%;font-size:11px;margin-top:12px">重新开始测验</button></aside></div>
-    <div class="info-strip">🔒 本站没有登录、统计追踪或成绩上传。标记掌握与测验记录只通过浏览器 localStorage 保存。</div>
-  </section>
+    <section class="view active" id="home">
+      <div class="hero"><div class="hero-inner">
+        <div class="hero-kicker">KOTOBA / YOUR JAPANESE ATELIER</div>
+        <h1>言葉を、<br><em>ひとつずつ。</em></h1>
+        <p class="hero-desc">一词一语，慢慢积累。把每一个「わからない」，<br>变成自己的「わかった」。</p>
+        <div class="hero-cta"><button class="action primary" data-go="library">打开语法笔记　→</button><button class="action secondary" data-go="quiz">开始复习　↗</button></div>
+      </div><div class="hero-orbit" aria-hidden="true"><div class="hero-glyph">語</div></div><div class="hero-stamp">言葉の庭 · STUDY EDITION</div><div class="hero-corner">VOL. 01 — JLPT N5</div></div>
+      <div class="section-bar"><div><span class="eyebrow">YOUR PROGRESS / 記録</span><h2>每一天，都算数。</h2></div><span class="meta">仅在此浏览器保存</span></div>
+      <div class="metric-grid">
+        <div class="metric" data-glyph="文"><div class="label">已整理知识点</div><div class="value" id="totalLessons">38<span class="unit"> topics</span></div><div class="mini-track"><span style="width:100%;background:#b7bbb1"></span></div></div>
+        <div class="metric" data-glyph="習"><div class="label">你标记的已掌握</div><div class="value" id="mastered">0<span class="unit"> topics</span></div><div class="mini-track"><span id="masterBar"></span></div></div>
+        <div class="metric" data-glyph="試"><div class="label">本站复习正确率</div><div class="value" id="accuracy">—<span class="unit"> / 未测验</span></div><div class="mini-track"><span id="accuracyBar"></span></div></div>
+      </div>
+      <div class="section-bar"><div><span class="eyebrow">JOURNAL / 今日の日本語</span><h2>今日的一句日语</h2></div><span class="meta">RECENTLY LEARNED</span></div>
+      <div class="bento"><article class="panel daily"><div class="eyebrow" style="color:#956951">TODAY'S PHRASE · 一日一句</div><div class="jp">日本へ行きたいです。</div><div class="kana">にほんへ いきたいです。</div><div class="romaji">Nihon e ikitai desu.</div><div class="translation">我想去日本。</div><div style="font-size:10px;color:#9e978e;margin-top:18px">語法：～たいです · 表示愿望</div></article>
+        <article class="panel study-map"><span class="eyebrow">YOUR ROADMAP</span><h3 style="margin-top:8px">从基础，到自然表达</h3><p>按我们真实学习过的内容整理。</p><div class="map-row"><span>01　基础助词与判断句</span><strong>已学习 ✓</strong></div><div class="map-row"><span>02　指示词与动词变形</span><strong>已学习 ✓</strong></div><div class="map-row"><span>03　邀请与愿望表达</span><strong>正在巩固 ↗</strong></div><div class="map-row"><span>04　否定愿望过去式</span><strong>第49题待练</strong></div></article></div>
+      <div class="section-bar"><div><span class="eyebrow">CHOOSE YOUR MODE</span><h2>开始今天的学习</h2></div></div>
+      <div class="feature-grid">
+        <button class="feature" data-go="library"><span class="icon">文</span><span class="text"><h3>语法图鉴</h3><p>38张知识卡 · 例句精读</p></span><span class="arrow">↗</span></button>
+        <button class="feature" data-go="vocab"><span class="icon">字</span><span class="text"><h3>单词手帐</h3><p>34张闪卡 · 沉浸记忆</p></span><span class="arrow">↗</span></button>
+        <button class="feature" data-go="quiz"><span class="icon">試</span><span class="text"><h3>巩固练习</h3><p>随机10题 · 详细解析</p></span><span class="arrow">↗</span></button>
+      </div>
+    </section>
+    <section class="view" id="library">
+      <div class="page-head"><span class="eyebrow">02 / GRAMMAR ATLAS</span><h1>文法を、丁寧に。</h1><p>把零散的知识点整理成有秩序的学习图鉴。支持分类筛选、原文检索，以及展开查看详细例句。</p></div>
+      <div class="toolbar"><input id="lessonSearch" class="search" type="search" placeholder="搜索：助词 / ～たい / 图书馆 / 日语例句 …" aria-label="搜索语法"><label class="toggle-label"><input id="onlyNew" type="checkbox">只看尚未标记掌握</label></div>
+      <div class="filters" id="filters"></div><div class="lesson-grid" id="lessonGrid"></div>
+    </section>
+    <section class="view" id="vocab">
+      <div class="page-head"><span class="eyebrow">03 / VOCABULARY ATLAS</span><h1>単語を、ひとつずつ。</h1><p>先自己想一想读音，再翻牌核对。键盘 ← → 可切换卡片，空格键可翻面。</p></div>
+      <div class="vocab-layout">
+        <div class="flash-wrap"><div class="flash" role="button" tabindex="0" id="flash" aria-label="点击或按空格键显示词义"><span class="flash-index" id="flashIndex">CARD 01 / 34</span><div class="flash-word" id="flashWord">日本語</div><div class="flash-answer" id="flashAnswer" hidden><div id="flashKana"></div><div class="romaji" id="flashRoma"></div><div class="cn" id="flashCn"></div></div><div class="flash-help" id="flashHelp">TAP TO REVEAL · 点击查看答案</div></div><div class="flash-ctrl"><button class="action light" id="prevWord">← 上一张</button><button class="action dark" id="nextWord">下一张 →</button></div></div>
+        <div><input class="search" id="wordSearch" style="width:100%;margin-bottom:12px" type="search" placeholder="搜索汉字、假名、中文…" aria-label="搜索词汇"><div class="vocab-list"><div class="vocab-head"><span>言葉</span><span>読み方</span><span>意味</span></div><div id="wordRows"></div></div></div>
+      </div>
+    </section>
+    <section class="view" id="quiz">
+      <div class="page-head"><span class="eyebrow">04 / DAILY PRACTICE</span><h1>知識は、使ってこそ。</h1><p>每轮随机抽取10题，答完才显示解释。独立题库，不提前公布正式课程第49题的答案。</p></div>
+      <div class="quiz-layout"><div class="panel quiz-main" id="quizMain"></div><div class="quiz-side"><span class="eyebrow">A NOTE FOR YOU</span><h3>焦らずに。<br>一步一步来。</h3><p>不需要和任何人比较速度。读懂每个句子，再选择答案；比盲目刷题更重要。</p><button class="action light" id="restart" style="margin-top:15px;width:100%">重新开始 ↻</button></div></div>
+      <div class="privacy">🔒 本站不收集账号、位置或个人成绩。掌握标记与本站测验记录仅保存在当前浏览器。</div>
+    </section>
   </main>
-  <footer class="footer"><span>言葉の庭 · 小さな一歩から始めよう。</span><span>根据最近学过的 JLPT N5 知识整理 · Made for GitHub Pages</span></footer>
-</div>
-</div>
-<script>
-"use strict";
-const lessons = [
-{id:1,c:"基础",title:"です · 肯定判断",jp:"私は高校生です。",kana:"わたしは こうこうせいです。",rom:"Watashi wa kōkōsei desu.",cn:"我是高中生。",note:"A は B です：A是B。礼貌判断句。"},
-{id:2,c:"基础",title:"ではありません · 否定",jp:"私は日本人ではありません。",kana:"わたしは にほんじんでは ありません。",rom:"Watashi wa nihonjin dewa arimasen.",cn:"我不是日本人。",note:"ではありません表示礼貌的否定判断。"},
-{id:3,c:"基础",title:"か · 疑问",jp:"田中さんは先生ですか。",kana:"たなかさんは せんせいですか。",rom:"Tanaka-san wa sensei desu ka.",cn:"田中是老师吗？",note:"句末的か常用于提出问题。"},
-{id:4,c:"助词",title:"の · 所属",jp:"これは私の本です。",kana:"これは わたしの ほんです。",rom:"Kore wa watashi no hon desu.",cn:"这是我的书。",note:"名词＋の＋名词，表示所属或名词修饰。"},
-{id:5,c:"助词",title:"は · 提示话题",jp:"私は学生です。",kana:"わたしは がくせいです。",rom:"Watashi wa gakusei desu.",cn:"我是学生。",note:"作助词时，は读wa，而不是ha。"},
-{id:6,c:"助词",title:"が · 标记主语",jp:"だれが来ますか。",kana:"だれが きますか。",rom:"Dare ga kimasu ka.",cn:"谁会来？",note:"疑问词作为主语时，常用が。"},
-{id:7,c:"助词",title:"も · 也",jp:"私も高校生です。",kana:"わたしも こうこうせいです。",rom:"Watashi mo kōkōsei desu.",cn:"我也是高中生。",note:"も表示类似或相同的情况。"},
-{id:8,c:"助词",title:"を · 动作对象",jp:"日本語を勉強します。",kana:"にほんごを べんきょうします。",rom:"Nihongo o benkyō shimasu.",cn:"学习日语。",note:"を标记动作对象，读o。"},
-{id:9,c:"助词",title:"に · 具体时刻",jp:"毎朝7時に起きます。",kana:"まいあさ しちじに おきます。",rom:"Maiasa shichiji ni okimasu.",cn:"每天早上七点起床。",note:"具体几点发生动作，常用に；毎朝本身通常不加に。"},
-{id:10,c:"助词",title:"に · 存在地点",jp:"図書館に本があります。",kana:"としょかんに ほんが あります。",rom:"Toshokan ni hon ga arimasu.",cn:"图书馆里有书。",note:"地点＋に＋事物＋が＋あります。"},
-{id:11,c:"助词",title:"で · 动作场所",jp:"図書館で本を読みます。",kana:"としょかんで ほんを よみます。",rom:"Toshokan de hon o yomimasu.",cn:"在图书馆读书。",note:"与「に」表示存在位置不同，「で」表示动作发生的地点。"},
-{id:12,c:"助词",title:"で · 交通手段",jp:"バスで学校に行きます。",kana:"バスで がっこうに いきます。",rom:"Basu de gakkō ni ikimasu.",cn:"乘公交车去学校。",note:"交通工具等手段使用で。"},
-{id:13,c:"助词",title:"へ · 移动方向",jp:"日本へ行きます。",kana:"にほんへ いきます。",rom:"Nihon e ikimasu.",cn:"去日本。",note:"助词へ读e，标记移动方向。"},
-{id:14,c:"助词",title:"から・まで · 起终点",jp:"授業は9時から11時までです。",kana:"じゅぎょうは くじから じゅういちじまでです。",rom:"Jugyō wa kuji kara jūichiji made desu.",cn:"课程从九点到十一点。",note:"から表示起点，まで表示终点。"},
-{id:15,c:"助词",title:"と · 和某人一起",jp:"友達と映画を見ます。",kana:"ともだちと えいがを みます。",rom:"Tomodachi to eiga o mimasu.",cn:"和朋友一起看电影。",note:"と表示共同参与动作的人，也能用于列举名词。"},
-{id:16,c:"助词",title:"や・など · 举例列举",jp:"りんごやバナナなどを買います。",kana:"りんごや バナナなどを かいます。",rom:"Ringo ya banana nado o kaimasu.",cn:"买苹果、香蕉等东西。",note:"や表示不完全列举，常与など一起使用。"},
-{id:17,c:"位置与指示",title:"あります・います · 存在",jp:"箱の中に猫がいます。",kana:"はこの なかに ねこが います。",rom:"Hako no naka ni neko ga imasu.",cn:"箱子里有猫。",note:"人和动物通常用います；物品等通常用あります。"},
-{id:18,c:"位置与指示",title:"位置词 · 上下前后",jp:"学校の隣に図書館があります。",kana:"がっこうの となりに としょかんが あります。",rom:"Gakkō no tonari ni toshokan ga arimasu.",cn:"学校旁边有图书馆。",note:"上うえ・下した・中なか・前まえ・後ろうしろ・隣となり。"},
-{id:19,c:"位置与指示",title:"ここ・そこ・あそこ",jp:"図書館はあそこです。",kana:"としょかんは あそこです。",rom:"Toshokan wa asoko desu.",cn:"图书馆在那边。",note:"ここ近说话者；そこ近听话者；あそこ远离双方。"},
-{id:20,c:"位置与指示",title:"これ・それ・あれ",jp:"これは私の本です。",kana:"これは わたしの ほんです。",rom:"Kore wa watashi no hon desu.",cn:"这是我的书。",note:"这组词可以独立指代物品；询问哪一个用どれ。"},
-{id:21,c:"位置与指示",title:"この・その・あの・どの",jp:"この本は面白いです。",kana:"この ほんは おもしろいです。",rom:"Kono hon wa omoshiroi desu.",cn:"这本书很有趣。",note:"这组词后面必须直接接名词，如この本、どの本。"},
-{id:22,c:"位置与指示",title:"だれ・だれの・どこ",jp:"これはだれの傘ですか。",kana:"これは だれの かさですか。",rom:"Kore wa dare no kasa desu ka.",cn:"这是谁的雨伞？",note:"だれ＝谁；だれの＝谁的；どこ＝哪里。"},
-{id:23,c:"形容词",title:"い形容词 · 否定",jp:"このかばんは高くないです。",kana:"この かばんは たかくないです。",rom:"Kono kaban wa takakunai desu.",cn:"这个包不贵。",note:"高い→高くない；过去是高かった／高くなかった。"},
-{id:24,c:"形容词",title:"いい · 特殊变形",jp:"昨日の天気はよくなかったです。",kana:"きのうの てんきは よくなかったです。",rom:"Kinō no tenki wa yokunakatta desu.",cn:"昨天的天气不好。",note:"いい→よくない→よかった→よくなかった。"},
-{id:25,c:"形容词",title:"な形容词 · 静か",jp:"ここは静かな町です。",kana:"ここは しずかな まちです。",rom:"Koko wa shizuka na machi desu.",cn:"这里是安静的城镇。",note:"修饰名词时加な；否定：静かじゃないです；过去否定：静かじゃなかったです。"},
-{id:26,c:"形容词",title:"あまり＋否定",jp:"今日はあまり元気じゃないです。",kana:"きょうは あまり げんきじゃないです。",rom:"Kyō wa amari genki ja nai desu.",cn:"今天精神不太好。",note:"あまり常与否定搭配，表示不太……。"},
-{id:27,c:"动词",title:"五段动词 · ます形",jp:"本を読みます。",kana:"ほんを よみます。",rom:"Hon o yomimasu.",cn:"读书。",note:"读む→読みます；話す→話します；行く→行きます。"},
-{id:28,c:"动词",title:"一段动词 · ます形",jp:"朝ご飯を食べます。",kana:"あさごはんを たべます。",rom:"Asagohan o tabemasu.",cn:"吃早饭。",note:"食べる→食べます；見る→見ます；去掉る再加ます。"},
-{id:29,c:"动词",title:"する・来る · 不规则动词",jp:"友達が来ます。",kana:"ともだちが きます。",rom:"Tomodachi ga kimasu.",cn:"朋友会来。",note:"する→します；来る（くる）→来ます（きます）。"},
-{id:30,c:"动词",title:"ませんでした · 过去否定",jp:"昨日、映画を見ませんでした。",kana:"きのう、えいがを みませんでした。",rom:"Kinō, eiga o mimasen deshita.",cn:"昨天没有看电影。",note:"ます／ません／ました／ませんでした构成基础礼貌时态。"},
-{id:31,c:"语气与邀请",title:"ね · 共鸣与确认",jp:"今日はいい天気ですね。",kana:"きょうは いい てんきですね。",rom:"Kyō wa ii tenki desu ne.",cn:"今天天气真好啊。",note:"ね常表达感叹、确认或希望对方认同。"},
-{id:32,c:"语气与邀请",title:"よ · 告知与强调",jp:"図書館はあそこですよ。",kana:"としょかんは あそこですよ。",rom:"Toshokan wa asoko desu yo.",cn:"图书馆在那边哦。",note:"よ通常向对方提供或强调信息。"},
-{id:33,c:"语气与邀请",title:"～ませんか · 礼貌邀请",jp:"一緒に映画を見ませんか。",kana:"いっしょに えいがを みませんか。",rom:"Issho ni eiga o mimasen ka.",cn:"要不要一起看电影？",note:"ます形去掉ます＋ませんか，委婉邀请对方。"},
-{id:34,c:"语气与邀请",title:"～ましょう · 共同行动",jp:"明日、一緒に図書館へ行きましょう。",kana:"あした、いっしょに としょかんへ いきましょう。",rom:"Ashita, issho ni toshokan e ikimashō.",cn:"明天一起去图书馆吧！",note:"ます形去掉ます＋ましょう，提出共同行动建议。"},
-{id:35,c:"愿望",title:"～たいです · 想做",jp:"私は日本へ行きたいです。",kana:"わたしは にほんへ いきたいです。",rom:"Watashi wa Nihon e ikitai desu.",cn:"我想去日本。",note:"ます形去掉ます＋たいです；表达自己想做某事。"},
-{id:36,c:"愿望",title:"～たくないです · 不想做",jp:"今日は映画を見たくないです。",kana:"きょうは えいがを みたくないです。",rom:"Kyō wa eiga o mitakunai desu.",cn:"今天不想看电影。",note:"たい→たくない，表示否定愿望。"},
-{id:37,c:"愿望",title:"～たかったです · 过去想做",jp:"昨日、寿司を食べたかったです。",kana:"きのう、すしを たべたかったです。",rom:"Kinō, sushi o tabetakatta desu.",cn:"昨天想吃寿司。",note:"たい→たかった；过去想做，不代表动作已发生。"},
-{id:38,c:"愿望",title:"～たくなかったです · 过去不想做",jp:"昨日、映画を見たくなかったです。",kana:"きのう、えいがを みたくなかったです。",rom:"Kinō, eiga o mitakunakatta desu.",cn:"昨天不想看电影。",note:"たくない→たくなかった；本知识刚讲完，正式第49题尚未作答。"}
-];
-const words=[
-["日本語","にほんご","nihongo","日语"],["高校生","こうこうせい","kōkōsei","高中生"],["先生","せんせい","sensei","老师"],["学校","がっこう","gakkō","学校"],["図書館","としょかん","toshokan","图书馆"],["教室","きょうしつ","kyōshitsu","教室"],["友達","ともだち","tomodachi","朋友"],["妹","いもうと","imōto","妹妹"],["公園","こうえん","kōen","公园"],["映画","えいが","eiga","电影"],["本","ほん","hon","书"],["傘","かさ","kasa","雨伞"],["今日","きょう","kyō","今天"],["昨日","きのう","kinō","昨天"],["明日","あした","ashita","明天"],["毎朝","まいあさ","maiasa","每天早上"],["授業","じゅぎょう","jugyō","课程"],["勉強","べんきょう","benkyō","学习"],["一緒","いっしょ","issho","一起"],["面白い","おもしろい","omoshiroi","有趣"],["静か","しずか","shizuka","安静"],["元気","げんき","genki","精神好"],["読む","よむ","yomu","读"],["見る","みる","miru","看"],["食べる","たべる","taberu","吃"],["飲む","のむ","nomu","喝"],["行く","いく","iku","去"],["来る","くる","kuru","来"],["起きる","おきる","okiru","起床"],["猫","ねこ","neko","猫"],["上","うえ","ue","上面"],["下","した","shita","下面"],["隣","となり","tonari","旁边"],["寿司","すし","sushi","寿司"]
-];
-const bank=[
-{q:"私は毎朝7時（　）起きます。",hint:"わたしは まいあさ しちじ（　）おきます。 · 每天早上七点起床",a:["を","に","で","と"],ok:1,why:"具体时间点「7時」后通常用「に」。"},
-{q:"図書館（　）本を読みます。",hint:"としょかん（　）ほんを よみます。 · 在图书馆读书",a:["に","から","で","も"],ok:2,why:"读书是动作，表示动作发生的场所用「で」。"},
-{q:"図書館（　）本があります。",hint:"としょかん（　）ほんが あります。 · 图书馆里有书",a:["で","へ","を","に"],ok:3,why:"表示事物存在的地点，使用「に」。"},
-{q:"だれ（　）来ますか。",hint:"だれ（　）きますか。 · 谁会来？",a:["は","が","を","の"],ok:1,why:"疑问词「だれ」作为主语，通常搭配「が」。"},
-{q:"私（　）日本語を勉強します。",hint:"わたし（　）にほんごを べんきょうします。 · 我也学习日语",a:["も","で","を","へ"],ok:0,why:"表示“也”使用助词「も」。"},
-{q:"授業は9時（　）11時までです。",hint:"じゅぎょうは くじ（　）じゅういちじまでです。 · 课程从九点到十一点",a:["に","で","から","を"],ok:2,why:"「から」表示起点，「まで」表示终点。"},
-{q:"（　）本は私のです。",hint:"（　）ほんは わたしのです。 · 这本书是我的",a:["これ","この","それ","あれ"],ok:1,why:"直接修饰名词「本」应使用「この」。"},
-{q:"昨日、このかばんは（　）。",hint:"きのう、このかばんは（　）。 · 昨天这个包不贵",a:["高くないです","高かったです","高くなかったです","高いです"],ok:2,why:"い形容词过去否定：高い→高くなかったです。"},
-{q:"一緒に映画を（　）。",hint:"いっしょに えいがを（　）。 · 要不要一起看电影？",a:["見ませんか","見ました","見たくないです","見ません"],ok:0,why:"礼貌邀请用「～ませんか」。"},
-{q:"明日、一緒に図書館へ（　）。",hint:"あした、いっしょに としょかんへ（　）。 · 明天一起去图书馆吧！",a:["行きません","行きます","行きませんでした","行きましょう"],ok:3,why:"提议共同行动用「～ましょう」。"},
-{q:"私は日本へ（　）。",hint:"わたしは にほんへ（　）。 · 我想去日本",a:["行きたいです","行きません","行きました","行きませんか"],ok:0,why:"表达自己的愿望使用「～たいです」。"},
-{q:"昨日、映画を（　）。",hint:"きのう、えいがを（　）。 · 昨天想看电影",a:["見ました","見たかったです","見たいです","見ません"],ok:1,why:"过去的愿望用「～たかったです」，不表示实际看了。"},
-{q:"今日はいい天気です（　）。",hint:"きょうは いい てんきです（　）。 · 今天天气真好啊！（寻求共鸣）",a:["に","を","ね","か"],ok:2,why:"表示感叹或寻求认同，使用「ね」。"},
-{q:"図書館はあそこです（　）。",hint:"としょかんは あそこです（　）。 · 图书馆在那边哦！（告知）",a:["よ","を","に","か"],ok:0,why:"主动告诉对方信息或加强语气可用「よ」。"},
-{q:"私は日本のアニメを（　）。",hint:"わたしは にほんの アニメを（　）。 · 我想看日本动漫",a:["見ましょう","見ました","見たいです","見ませんか"],ok:2,why:"表达自己想看的愿望，使用「見たいです」。"}
-];
-const categories=["全部","基础","助词","位置与指示","形容词","动词","语气与邀请","愿望"];
-const KEY="kotoba-niwa-n5-v1";let state={mastered:[],attempts:0,correct:0};
-try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved && Array.isArray(saved.mastered)){state={mastered:saved.mastered.filter(x=>Number.isInteger(x)),attempts:Number(saved.attempts)||0,correct:Number(saved.correct)||0}}}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
-const $=id=>document.getElementById(id);
-let currentCategory="全部",wordIndex=0,flipped=false,wordQuery="",quizSet=[],quizIndex=0,quizPicked=-1,quizChecked=false,quizScore=0;
-function refreshStats(){
-$("navLessonCount").textContent=lessons.length;
-$("statLessonTotal").textContent=lessons.length;
-$("statMastered").textContent=state.mastered.length;
-$("statMasterBar").style.width=100*state.mastered.length/lessons.length+"%";
-$("statCorrect").textContent=state.correct;
-$("statAttempts").textContent="/ "+state.attempts;
-$("statQuizBar").style.width=(state.attempts?100*state.correct/state.attempts:0)+"%";
-}
-function go(view){
-if(!["home","lessons","vocab","quiz"].includes(view))view="home";
-document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+view));
-document.querySelectorAll(".nav-item").forEach(n=>n.classList.toggle("active",n.dataset.nav===view));
-$("crumbName").textContent=({home:"学习首页",lessons:"语法笔记",vocab:"词汇闪卡",quiz:"互动测验"})[view];
-history.replaceState(null,"","#"+view);
-window.scrollTo({top:0,behavior:"smooth"});
-if(view==="lessons")renderLessons();
-if(view==="vocab")renderWords();
-if(view==="quiz"&&!quizSet.length)startQuiz();
-}
-document.querySelectorAll("[data-nav]").forEach(n=>n.addEventListener("click",()=>go(n.dataset.nav)));
-document.querySelectorAll("[data-go]").forEach(n=>n.addEventListener("click",()=>go(n.dataset.go)));
-$("toggleReading").addEventListener("click",function(){const b=document.body.classList.toggle("hide-reading");$("readingState").textContent=b?"隐藏读音":"显示读音"});
-function renderFilters(){
-$("lessonFilters").innerHTML=categories.map(c=>'<button class="filter'+(c===currentCategory?' active':'')+'" data-filter="'+c+'">'+c+'</button>').join("");
-$("lessonFilters").querySelectorAll("button").forEach(b=>b.addEventListener("click",function(){currentCategory=this.dataset.filter;renderFilters();renderLessons()}));
-}
-function renderLessons(){
-const q=$("lessonSearch").value.trim().toLowerCase();const only=$("onlyNew").checked;
-const arr=lessons.filter(l=>(currentCategory==="全部"||l.c===currentCategory)&&(!only||!state.mastered.includes(l.id))&&(!q||[l.title,l.jp,l.kana,l.rom,l.cn,l.note,l.c].join(" ").toLowerCase().includes(q)));
-$("lessonEmpty").hidden=arr.length>0;
-$("lessonGrid").innerHTML=arr.map(l=>'<article class="lesson-card"><div class="lesson-top"><span class="tag">'+l.c+'</span><span class="muted" style="font-size:10px">N5 · '+String(l.id).padStart(2,'0')+'</span></div><h3>'+l.title+'</h3><div class="jp-sample">'+l.jp+'</div><div class="kana">'+l.kana+'</div><div class="roma">'+l.rom+'</div><div class="cn">'+l.cn+'</div><div class="notes">'+l.note+'</div><div class="lesson-foot"><span class="muted" style="font-size:10px">文法 · Grammar</span><button class="master'+(state.mastered.includes(l.id)?' done':'')+'" data-master="'+l.id+'">'+(state.mastered.includes(l.id)?'✓ 已掌握':'+ 标记掌握')+'</button></div></article>').join("");
-$("lessonGrid").querySelectorAll("[data-master]").forEach(b=>b.addEventListener("click",function(){const id=Number(this.dataset.master);state.mastered=state.mastered.includes(id)?state.mastered.filter(x=>x!==id):state.mastered.concat(id);save();refreshStats();renderLessons()}));
-}
-$("lessonSearch").addEventListener("input",renderLessons);
-$("onlyNew").addEventListener("change",renderLessons);
-function displayedWords(){return words.filter(w=>!wordQuery||w.join(" ").toLowerCase().includes(wordQuery))}
-function renderFlash(){
-const a=displayedWords();if(!a.length){$("flashWord").textContent="没有结果";$("flashAnswer").style.display="none";$("flashCounter").textContent="0 / 0";return}
-wordIndex=(wordIndex+a.length)%a.length;const w=a[wordIndex];$("flashCounter").textContent=String(wordIndex+1).padStart(2,"0")+" / "+a.length;$("flashWord").textContent=w[0];$("flashKana").textContent=w[1];$("flashRoma").textContent=w[2];$("flashCn").textContent=w[3];$("flashAnswer").style.display=flipped?"block":"none";$("flashHint").textContent=flipped?"再点一次隐藏答案":"点击卡片翻面";
-}
-function renderWords(){wordQuery=$("vocabSearch").value.trim().toLowerCase();const a=displayedWords();$("wordList").innerHTML=a.length?a.map(w=>'<div class="word-row"><strong>'+w[0]+'</strong><span class="kana">'+w[1]+'</span><span>'+w[3]+'</span></div>').join(""):'<div class="empty">没有匹配的词汇。</div>';renderFlash()}
-$("vocabSearch").addEventListener("input",()=>{wordIndex=0;flipped=false;renderWords()});
-function flip(){flipped=!flipped;renderFlash()}
-$("flashcard").addEventListener("click",flip);
-$("flashcard").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}});
-$("prevWord").addEventListener("click",()=>{wordIndex--;flipped=false;renderFlash()});
-$("nextWord").addEventListener("click",()=>{wordIndex++;flipped=false;renderFlash()});
-function startQuiz(){
-quizSet=bank.slice().sort(()=>Math.random()-.5).slice(0,10);
-quizIndex=0;quizPicked=-1;quizChecked=false;quizScore=0;renderQuiz()
-}
-function renderQuiz(){
-if(quizIndex>=quizSet.length){
-$("quizArea").innerHTML='<div class="quiz-done"><div class="eyebrow">QUIZ COMPLETED</div><div class="big">'+quizScore+'<span style="font-size:23px;color:#95aa9e"> / '+quizSet.length+'</span></div><h2>お疲れさまでした！</h2><p class="muted">完成本轮复习。错误的知识点可以到语法笔记中重新学习。</p><button class="btn" id="again">再练一轮 ↗</button></div>';
-$("again").addEventListener("click",startQuiz);refreshStats();return}
-const q=quizSet[quizIndex];$("quizArea").innerHTML='<div class="quiz-counter"><span>QUESTION '+String(quizIndex+1).padStart(2,'0')+' / '+quizSet.length+'</span><span>已答对 '+quizScore+' 题</span></div><div class="quiz-progress"><div style="width:'+100*(quizIndex)/quizSet.length+'%"></div></div><h2 class="quiz-question">'+q.q+'</h2><div class="quiz-context">'+q.hint+'</div><div class="answers">'+q.a.map((x,i)=>'<button class="answer" data-choice="'+i+'">'+String.fromCharCode(65+i)+'.　'+x+'</button>').join("")+'</div><div id="quizFeedback"></div><div class="quiz-actions"><button id="checkQuiz" class="btn" disabled>检查答案</button><button id="nextQuiz" class="btn btn-secondary" style="display:none">下一题 →</button></div>';
-$("quizArea").querySelectorAll("[data-choice]").forEach(b=>b.addEventListener("click",function(){if(quizChecked)return;quizPicked=Number(this.dataset.choice);$("quizArea").querySelectorAll(".answer").forEach(a=>a.classList.toggle("selected",Number(a.dataset.choice)===quizPicked));$("checkQuiz").disabled=false}));
-$("checkQuiz").addEventListener("click",function(){
-if(quizPicked<0||quizChecked)return;quizChecked=true;
-const correct=quizPicked===q.ok;if(correct){quizScore++;state.correct++}state.attempts++;save();refreshStats();
-$("quizArea").querySelectorAll(".answer").forEach(a=>{const i=Number(a.dataset.choice);a.disabled=true;a.classList.remove("selected");if(i===q.ok)a.classList.add("correct");else if(i===quizPicked)a.classList.add("wrong")});
-$("quizFeedback").innerHTML='<div class="feedback"><strong>'+(correct?'✓ 回答正确！':'再巩固一下吧。')+'</strong><br>'+q.why+'</div>';
-$("checkQuiz").style.display="none";$("nextQuiz").style.display="inline-flex";
-});
-$("nextQuiz").addEventListener("click",()=>{quizIndex++;quizPicked=-1;quizChecked=false;renderQuiz()});
-}
-$("restartQuiz").addEventListener("click",startQuiz);
-renderFilters();refreshStats();renderLessons();renderWords();go(location.hash.slice(1)||"home");
-window.addEventListener("hashchange",()=>go(location.hash.slice(1)||"home"));
-</script>
+  <footer class="footer"><span>KOTOBA STUDIO © 2026 · MADE FOR LEARNING</span><span>「千里の道も一歩から」 · 从第一步开始</span></footer>
+</div></div>
+<dialog id="detailModal"><div class="modal-head"><span class="eyebrow" id="modalCat">GRAMMAR / 文法</span><button class="icon-btn" type="button" id="closeModal" aria-label="关闭">×</button></div><div class="modal-body" id="modalBody"></div></dialog>
 </body>
 </html>
