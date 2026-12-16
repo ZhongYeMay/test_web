@@ -1,0 +1,1 @@
+{"name":"hare-study","private":true,"scripts":{"dev":"vite","build":"vite build --base=./"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0","lucide-react":"^1.31.0","vite":"^7.3.0"}}
